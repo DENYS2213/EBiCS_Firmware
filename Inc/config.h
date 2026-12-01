@@ -30,8 +30,8 @@
 #define CAL_BAT_V 256
 #define CAL_V 25
 #define CAL_I 38LL<<8
-#define INDUCTANCE 6LL
-#define RESISTANCE 40LL
+#define INDUCTANCE 50LL
+#define RESISTANCE 160LL
 #define FLUX_LINKAGE 1200LL
 #define GAMMA 9LL
 //#define FAST_LOOP_LOG
@@ -110,9 +110,9 @@
 
 #define REGEN_CURRENT 800
 #define REGEN_CURRENT_MAX 10000
-#define ADC_BRAKE
+//#define ADC_BRAKE
 
 //---------------------------------------------------------------------
-#define AUTODETECT 1
+#define AUTODETECT 0
 
 #endif /* CONFIG_H_ */
