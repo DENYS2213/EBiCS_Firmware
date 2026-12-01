@@ -49,9 +49,9 @@
 //#define BATTERY_LEVEL_0 320000 //moved to display_kunteng.h
 #define BATTERY_LEVEL_1 323000
 #define BATTERY_LEVEL_2 329000
-#define BATTERY_LEVEL_3 344000
-#define BATTERY_LEVEL_4 368000
-#define BATTERY_LEVEL_5 380000
+#define BATTERY_LEVEL_3 364000
+#define BATTERY_LEVEL_4 398000
+#define BATTERY_LEVEL_5 420000
 
 //----------------------------------------------------------------------
 //PI-control factor settings
@@ -80,7 +80,7 @@
 //--------------------------------------------------------------------
 //Speed settings
 #define WHEEL_CIRCUMFERENCE 780
-#define GEAR_RATIO 11 //11 for BionX IGH3
+#define GEAR_RATIO 1 //1 for BionX IGH3
 #define SPEEDLIMIT 45
 #define PULSES_PER_REVOLUTION 1
 #define SPEEDSOURCE INTERNAL
